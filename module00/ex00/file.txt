@@ -1,0 +1,118 @@
+
+MODULE 00 - EXERCISE 00
+Prompt Improvement
+
+========================================
+MESSAGE 1: EMAIL FOR MY BOSS
+========================================
+
+Tool used: ChatGPT
+
+Original prompt:
+write me an email for my boss
+
+Original result:
+A generic professional email asking the manager for a meeting or discussion, without specifying the purpose or required information.
+
+Improved prompt:
+Act as a professional business communication assistant.
+
+I am a Project Manager at Lumio, a 40-person lighting company.
+
+Our company is moving its headquarters from Light City to Magrathea in 5 weeks.
+
+Write a professional email to my manager Marek asking for clarification about:
+
+1. The exact date and time of the relocation.
+2. What employees need to prepare.
+3. Which moving expenses and arrangements will be covered by the company.
+
+Keep the email polite, clear and concise.
+
+Improved result:
+Subject: Clarification Regarding the Upcoming Office Relocation
+
+Dear Marek,
+
+As we prepare for Lumio's upcoming headquarters relocation to Magrathea in five weeks, I would appreciate some clarification on a few points:
+
+- What is the exact date and time of the relocation?
+- What preparations are expected from employees before the move?
+- Which moving expenses and arrangements will be covered by the company?
+
+Thank you for your guidance.
+
+Best regards,
+Project Manager
+
+What made the difference:
+The improved prompt included the professional role, company context, recipient's name, relocation details and three specific questions. This helped generate a relevant and actionable email instead of a generic message.
+
+
+========================================
+MESSAGE 2: DINNER IDEA
+========================================
+
+Tool used: ChatGPT
+
+Original prompt:
+dinner idea
+
+Original result:
+A general dinner suggestion without considering the number of people, preparation time, budget or nutritional requirements.
+
+Improved prompt:
+I am a project manager at a lighting company. I live with my wife and two children aged 9 and 6.
+
+I want to prepare a healthy and affordable dinner for four people, with no more than 25 minutes of preparation.
+
+Suggest a meal with simple ingredients, and write the preparation steps and required quantities.
+
+Improved result:
+A practical dinner suggestion for a family of four, including simple ingredients, quantities and step-by-step preparation instructions designed to fit within 25 minutes.
+
+What made the difference:
+The improved prompt provided the family size, lifestyle context, budget preference, health requirements and time limit. This made the recommendation more practical and relevant.
+
+
+========================================
+MESSAGE 3: EXPLAIN PENSIONS
+========================================
+
+Tool used: ChatGPT
+
+Original prompt:
+explain pensions
+
+Original result:
+A general explanation of pensions, including the basic idea of retirement savings and income, without specifying the audience or desired level of detail.
+
+Improved prompt:
+Act as a financial education instructor.
+
+Explain what a pension is to someone with no previous knowledge of the subject.
+
+Include:
+
+1. What a pension is.
+2. How pension contributions work.
+3. The difference between public and private pensions.
+4. How people receive pension payments after retirement.
+5. A simple practical example.
+
+Use clear and simple language, organize the explanation into sections, and provide an easy example to help a beginner understand.
+
+Improved result:
+A structured beginner-friendly explanation covering the meaning of pensions, contributions, public and private pension systems, retirement payments and a practical example.
+
+What made the difference:
+The improved prompt defined the audience, assigned a role, specified the topics to cover and requested a practical example. This produced a clearer and more organized explanation.
+
+
+========================================
+FINAL CONCLUSION
+========================================
+
+This exercise demonstrates that the quality of an AI response depends heavily on the quality of the prompt.
+
+Adding context, defining a role, specifying the objective and setting clear requirements helps produce more accurate, useful and relevant results.
