@@ -1,246 +1,103 @@
-FIVE-DAY FAMILY DINNER PLAN
-Household: 2 adults and 2 children (ages 9 and 6)
-Day 3: 5 people, including Sam (nut allergy)
-Location for price estimates: Amman, Jordan
-Preparation-time limit: 30 minutes per dinner
+Discovery Piscine - AI Fundamentals — 42 Amman 7
 
-SECTION 1: FOOD IDENTIFIED IN THE REFRIGERATOR
+FOOD SPOTTED IN THE FRIDGE
+Top shelf
+- Skyr yogurt (large tub)
+- Strawberries (punnet)
+- St Môret cream cheese
+- Small tub of dip/spread (unidentified)
+- Jar of yellow sauce/mustard
+- Container of green vegetables/herbs
+Second shelf
+- Packaged sliced cold cuts (ham-style)
+- Sliced cheese
+- Cherry tomatoes
+- Small jar with label (sauce/pickles)
+Third shelf
+- Salad leaves (lettuce)
+- Grated carrots
+- Cherry tomato and leaf salad
+Wine rack
+- 4 bottles of wine
+Fourth shelf
+- Container of grapes/olives
+- Diced mango/pineapple
+- Pasta salad
+- Small dips/salads (red-lid and cup)
+- Activia yogurt cups
+Drawers
+- Carrots
+- Red bell pepper, green bell pepper
+- Oranges, pears/apples, lemon-like fruit
+- Bottom drawer: wrapped cold cuts/sausage (unidentified)
+Door - top
+- Eggs (about 5)
+- Jams/jars (berry jam, pickled items)
+- Beige spread jar (possible nut butter, unverified)
+- Green-label jar (possible pesto, unverified)
+Door - middle
+- Jar of olives/tapenade
+- Vinaigrette bottle
+- Yellow mustard
+- Heinz tomato ketchup
+- Mayonnaise
+- Dark sauce bottle
+Door - bottom
+- Lactel milk, fresh milk bottle
+- Alpro almond drink (CONTAINS NUTS)
+- Pressade orange juice, orange juice bottle
+- Coca-Cola
+- Evian water, San Pellegrino
 
-A. Clearly identifiable items
+DINNERS FOR THE NEXT 5 DAYS
+| Day | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Veggie frittata + carrot/lettuce salad | 4 | Eggs, red and green bell pepper, cherry tomatoes, sliced cheese, grated carrots, salad leaves | 25 min |
+| Day 2 | Creamy penne with peppers and tomatoes, carrot sticks | 4 | St Môret, bell peppers, cherry tomatoes, carrots, Activia (dessert) | 25 min |
+| Day 3 | Lemon-mustard chicken with rice + fresh salad; skyr and strawberries (NUT-FREE) | 5 | Mustard, salad leaves, cherry tomatoes, grated carrots, vinaigrette, skyr, strawberries | 30 min |
+| Day 4 | Wraps/pita with cold cuts, cheese and crunchy veg | 4 | Cold cuts, sliced cheese, lettuce, cherry tomatoes, carrots, mayonnaise, mustard, ketchup | 15 min |
+| Day 5 | Egg fried rice with veg, fruit salad | 4 | Eggs, carrots, bell peppers, diced mango, oranges, pears/apples (leftover rice from Day 3) | 20 min |
 
-Dairy and eggs
-- Skyr yogurt (container labelled Skyr).
-- St Môret cream cheese.
-- Lactel milk carton.
-- Alpro Amande almond drink.
-- Eggs in a carton in the refrigerator door.
-- Several other yogurt or dairy pots/containers; some labels are not readable.
-- Cheese in wrapped blocks or packs.
-- A pack that appears to contain sliced cheese.
+SHOPPING LIST
+Aisle: Fruit and vegetables
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Lemons, 1 kg | 0.80 |
+| Cucumbers, 1 kg | 0.70 |
+| Tomatoes, 1 kg | 0.80 |
+| Onions, 1 kg | 0.50 |
+| Garlic | 0.30 |
+| Fresh parsley | 0.25 |
 
-Fruit and vegetables
-- Strawberries.
-- Leafy salad greens / lettuce.
-- Shredded carrots.
-- Whole carrots.
-- Cherry tomatoes.
-- One red bell pepper.
-- One green bell pepper.
-- Grapes.
-- Cubed yellow fruit, possibly pineapple.
-- Apples.
-- Oranges.
+Aisle: Meat
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Chicken breast, 1.2 kg | 5.50 |
 
-Other food and condiments
-- Heinz tomato ketchup.
-- Yellow mustard in a squeeze bottle.
-- A white mayonnaise-like condiment (label not fully readable).
-- A jar of pickles or preserved vegetables.
-- Several additional jars of spreads, sauces or preserves; exact contents are not all readable.
-- A large prepared salad or mixed-food container; exact ingredients are unclear.
-- Activia-branded dairy product.
+Aisle: Dairy and eggs
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Eggs, 12 | 2.50 |
+| Grated mozzarella, 200 g | 2.00 |
 
-Drinks
-- Orange juice carton (Pressade).
-- Orange juice bottle.
-- Coca-Cola.
-- Evian bottled water.
-- San Pellegrino sparkling water.
+Aisle: Frozen
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Peas, 500 g | 1.20 |
 
-B. Visible items whose identity or contents are uncertain
-- Several sealed meat packages on the middle shelf: meat is visible, but the type and cut cannot be identified reliably.
-- A small tub/container on the upper shelf with an unreadable label.
-- A jar containing a yellow or pale condiment; exact product uncertain.
-- A green jar and several other jars on the refrigerator door; contents uncertain.
-- Dark glass bottles stored horizontally; contents cannot be identified from the image.
-- Several tubs on the lower shelf; some appear to be dairy or prepared foods, but exact contents are unclear.
-- A white bottle on the door; exact product is uncertain.
-- Small yellow-green fruits in the right crisper; they may be citrus fruit, but their exact identity is uncertain.
-- A wrapped item in the bottom drawer; contents uncertain.
+Aisle: Dry goods
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Penne, 2 x 500 g | 2.00 |
+| Basmati rice, 1 kg | 2.20 |
 
-Inventory note: Quantities, expiry dates, package ingredients and food condition cannot be established from the photograph. Check all items before use. No meat package is counted as confirmed chicken or beef.
+Aisle: Bakery
+| Item | Estimated price (JOD) |
+|------|------------------------------------|
+| Pita bread, 1 bag | 0.60 |
 
-SECTION 2: FIVE DINNERS
+Total: 19.35 JOD (about 24 EUR, well under the 60 EUR limit)
 
-DAY 1 — Mild minced-beef and vegetable rice
-People: 4
-Preparation time: 25–30 minutes
-
-Refrigerator ingredients used:
-- 2 carrots.
-- 1 red or green bell pepper.
-- About 150 g cherry tomatoes.
-
-Additional ingredients:
-- 500 g minced beef.
-- 300 g rice.
-- 1 small onion.
-- 1 garlic clove.
-- 1 tablespoon cooking oil.
-- Salt and mild seasoning.
-
-Preparation:
-1. Rinse the rice and cook it according to the package instructions.
-2. Dice the onion, garlic, carrots and bell pepper.
-3. Heat the oil and cook the minced beef until fully browned and cooked through.
-4. Add the vegetables and cook until tender. Add a little water if needed.
-5. Stir in halved cherry tomatoes and cook for 3–4 minutes. Season mildly.
-6. Serve the beef and vegetables over rice.
-
-DAY 2 — Creamy tuna, tomato and lettuce pasta
-People: 4
-Preparation time: 20–25 minutes
-
-Refrigerator ingredients used:
-- About 200 g cherry tomatoes.
-- About 100 g St Môret cream cheese.
-- A bowl of lettuce / leafy greens.
-
-Additional ingredients:
-- 350 g pasta.
-- 2 cans tuna, drained.
-- 1 small garlic clove.
-- 1 teaspoon cooking oil.
-- Salt and mild seasoning.
-
-Preparation:
-1. Cook the pasta according to the package instructions; reserve a little pasta water.
-2. Warm the oil and garlic in a pan. Add the halved cherry tomatoes and cook for 3–4 minutes.
-3. Add drained tuna and cream cheese. Loosen the sauce with a little pasta water.
-4. Add the cooked pasta and mix gently. Season mildly.
-5. Serve with washed lettuce on the side.
-
-DAY 3 — Plain chicken, vegetable and rice
-People: 5, including Sam
-Preparation time: 25–30 minutes
-
-Refrigerator ingredients used:
-- 2 carrots.
-- 1 red bell pepper.
-- 1 green bell pepper.
-
-Additional ingredients:
-- 750 g plain, unseasoned chicken breast.
-- 375 g rice.
-- 1 small onion.
-- 1 tablespoon cooking oil.
-- Salt, only if the label and source are verified.
-
-Preparation:
-1. Before cooking, confirm Sam's specific allergy requirements with Sam or their guardian.
-2. Wash hands and clean the counter, chopping board, knife, pan, utensils and serving dishes. Use clean equipment that has not contacted nuts.
-3. Rinse the rice and cook it in a clean pot.
-4. Cut the chicken and vegetables using the clean equipment.
-5. Heat the oil, cook the chicken thoroughly, then add the vegetables and cook until tender.
-6. Check that the chicken is fully cooked. Serve with the rice using clean serving utensils.
-
-NUT-ALLERGY PRECAUTIONS FOR DAY 3
-- Do not use nuts, almond milk, nut oils, pesto, sauces, marinades or unidentified packaged ingredients.
-- The refrigerator contains an Alpro Amande almond drink. Keep it away from Sam's preparation area and utensils.
-- Buy plain chicken and plain rice. Read the full ingredient list and allergen statement on every package.
-- Do not use products with a nut ingredient or a precautionary statement such as "may contain nuts" unless Sam's guardian confirms that the product is acceptable for Sam.
-- Check seasonings and any packaged food for nut ingredients and cross-contact warnings. Prefer simple, single-ingredient products with clear labels.
-- Wash fresh vegetables and prevent contact with shared utensils, surfaces, containers and serving spoons.
-- Prepare Sam's food first, keep it covered and separate, and use separate clean serving utensils.
-- If the allergy is severe or the label is unclear, do not use that product. Confirm the specific nut allergy and the required precautions with Sam's guardian.
-- A photograph cannot certify that any food or kitchen surface is allergen-free.
-
-DAY 4 — Cheese and vegetable omelette with potatoes and salad
-People: 4
-Preparation time: 25–30 minutes
-
-Refrigerator ingredients used:
-- Eggs from the refrigerator carton (use 6 if available).
-- About 100–150 g cheese from the visible cheese packs.
-- About 150 g cherry tomatoes.
-- A bowl of lettuce / leafy greens.
-- 1 carrot, grated.
-
-Additional ingredients:
-- 2 eggs (to make 8 eggs total).
-- 600 g potatoes.
-- 1 small onion.
-- 1 teaspoon cooking oil.
-- Salt and mild seasoning.
-
-Preparation:
-1. Dice the potatoes small and boil them until tender, about 10–12 minutes.
-2. Beat 8 eggs in a bowl. Add grated carrot, diced onion, halved tomatoes and grated or chopped cheese.
-3. Heat the oil in a non-stick pan. Add the egg mixture and cook gently until set throughout.
-4. Drain the potatoes and serve alongside the omelette.
-5. Wash and serve the lettuce as a simple side salad.
-
-DAY 5 — Chicken, tomato and cream-cheese pasta
-People: 4
-Preparation time: 25–30 minutes
-
-Refrigerator ingredients used:
-- About 200 g cherry tomatoes.
-- About 100 g St Môret cream cheese.
-- A bowl of lettuce / leafy greens.
-
-Additional ingredients:
-- 500 g plain chicken breast.
-- 350 g pasta.
-- 1 small garlic clove.
-- 1 teaspoon cooking oil.
-- Salt and mild seasoning.
-
-Preparation:
-1. Cook the pasta according to the package instructions.
-2. Cut the chicken into small strips. Heat the oil and cook the chicken thoroughly.
-3. Add garlic and halved cherry tomatoes; cook for 3–4 minutes.
-4. Stir in the cream cheese and a little pasta water to make a light sauce.
-5. Add the pasta and mix. Serve with washed lettuce.
-
-SECTION 3: SHOPPING LIST BY SUPERMARKET AISLE
-
-Exchange-rate basis: 1 EUR = 0.767285 JOD (indicative mid-market rate, 7 December 2026).
-Prices below are converted to euros and rounded to two decimal places.
-
-Meat and fish
-- Plain, unseasoned chicken breast: 1.25 kg total (750 g Day 3; 500 g Day 5) — estimated €8.15.
-- Minced beef: 500 g — estimated €2.82.
-- Tuna: 2 cans — estimated €3.39.
-
-Grains and pasta
-- Rice: 1 kg — estimated €1.43.
-- Pasta: 1 kg — estimated €1.56.
-
-Vegetables
-- Potatoes: 1 kg — estimated €0.85.
-- Onions: 1 kg — estimated €0.78.
-- Garlic: 1 bulb — estimated €0.33.
-
-Eggs
-- Eggs: 2 eggs, or the smallest available pack — estimated €1.04 allowance.
-  Note: The photo shows an egg carton, but the exact number of usable eggs cannot be confirmed. The recipe uses 8 eggs; buy enough to make up the difference.
-
-Cooking essentials
-- Cooking oil: 1 small bottle (approximately 500 ml) — estimated €1.95.
-- Salt and mild seasoning: small packs, only if not already at home — estimated €1.30.
-
-SECTION 4: COST SUMMARY AND BUDGET
-
-Meat and fish: €14.35
-Grains and pasta: €3.00
-Vegetables: €1.95
-Eggs allowance: €1.04
-Cooking essentials: €3.26
-
-ESTIMATED SHOPPING TOTAL: €23.60
-
-Budget comparison:
-- Maximum budget: €60.00.
-- Estimated shopping total: €23.60.
-- Estimated amount below the budget: €36.40.
-
-The JOD estimates from the original plan were converted using an indicative mid-market rate of 1 EUR = 0.767285 JOD on 7 December 2026. Euro amounts are rounded to two decimal places. Local shelf prices, pack sizes, supermarket and exchange fees may change the final cost. The egg allowance assumes only a small top-up is needed; buy the smallest practical pack if individual eggs are unavailable. If cooking oil, salt and seasoning are already at home, the actual purchase total will be lower.
-
-FINAL CHECK
-- Five different dinners are planned.
-- Each dinner is designed for 30 minutes or less.
-- Days 1, 2, 4 and 5 serve four people.
-- Day 3 serves five people and includes specific nut-allergy precautions.
-- Uncertain refrigerator items are clearly marked and are not relied upon as confirmed ingredients.
-- The estimated shopping total is below the €60 budget.
+NOTES
+- Household tastes: Mediterranean flavors (lemon, olive oil, herbs), mild food for the kids (pasta, eggs, cheese, raw veg with dip), a little chili for the adults at the table, no soda on weekdays, no pork (cold cuts assumed halal turkey/beef).
+- Day 3 nut safety: no pesto, no beige spread, no almond drink (Alpro), no unlabelled sauces. Use only olive oil, lemon, mustard, plain rice and fresh veg. Check the labels of the vinaigrette, mustard and skyr for "may contain nuts" before serving Sam.
