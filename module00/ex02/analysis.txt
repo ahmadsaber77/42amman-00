@@ -1,60 +1,50 @@
-
 1. NOTICE PERIOD IN THE LEASE
-
-The tenancy agreement requires the tenant to give THREE (3) MONTHS' notice.
-
-This requirement is stated in Article 6.1 of the lease. It is also the standard notice period under Article L-212 of the Housing Code of the Galactic Union.
-
-However, the tenant may qualify for a reduced notice period under Article L-213.
-
+Three (3) months (Article 6.1). Notice must be given by recorded delivery with
+acknowledgement of receipt, by bailiff's notice, or by hand against a signed receipt.
+This matches the default period in Housing Code Article L-212.
 
 2. REDUCED NOTICE PERIOD
-
-- Possible: YES
-
+- Possible: yes
 - Reason(s):
-
-1. The rented home is located in Light City, which is listed as a high-demand rental area in the appendix to the Housing Code.
-
-2. The tenant is being relocated by their employer, Lumio, because the company is moving its headquarters from Light City to Magrathea.
-
+  a) The flat is in Light City (Ursa Minor Beta), which is on the list of
+     high-demand rental areas in the appendix to the Housing Code.
+  b) Possible second ground: relocation by the employer (the company is moving
+     its headquarters). This is less solid, because I am choosing to follow the
+     company rather than being ordered to move. I rely on ground (a) only.
+  Condition: the reason must be stated in the notice letter and proof must be
+  sent with it (the lease showing the Light City address, plus the appendix
+  extract). Otherwise the 3-month period applies.
 - Article(s) of the Housing Code:
-
-Article L-213 (1°): The notice period is reduced to one month when the home is located in a high-demand rental area listed in the appendix.
-
-Article L-213 (2°): The notice period is reduced to one month when the tenant is relocated by their employer.
-
-The tenant must state the reason for the reduced notice period in the notice letter and provide supporting evidence when sending it. Otherwise, the standard three-month notice period applies.
-
+  Article L-213, 1°: "The notice period is reduced to one month in the following
+  cases: 1° the home is located in a high-demand rental area, as listed in the
+  appendix to this title".
+  Also L-210: the Code is mandatory and no contract may depart from it to the
+  tenant's detriment, so the lease's 3 months cannot override it.
 
 3. EARLIEST DEPARTURE
-
-- Letter sent: today
-
-- Estimated receipt by the landlord: in 3 days (estimated delivery time; not confirmed by the provided documents).
-
-- Earliest possible departure: One month after the landlord receives the notice letter, assuming the reduced notice period is properly claimed and supporting evidence is provided.
-
-  This is approximately 33 days after sending the letter, assuming receipt after 3 days.
-
-- Compatible with the move in 5 weeks: YES, based on this estimated delivery time.
-
-- Explanation:
-
-Article L-214 states that the notice period starts on the day the landlord receives the notice letter, not the day it is sent.
-
-Assuming the landlord receives the letter after 3 days, the one-month notice period ends approximately 33 days after sending it. Since the relocation is planned in 5 weeks (35 days), the departure should be compatible with the move.
-
-Under Article L-215, the tenant remains responsible for rent and charges during the notice period, unless a new tenant occupies the home earlier with the landlord's agreement.
-
+- Letter sent: today (7 December 2026), delivered by hand against a signed receipt
+- Estimated receipt by the landlord: in 0 days (same day, 7 December 2026)
+- Earliest possible departure: in 1 month, i.e. 7 January 2027 (about 4 weeks 2 days)
+- Compatible with the move in 5 weeks: yes
+- Explanation: under L-214 the notice period starts the day the landlord RECEIVES
+  the letter, not the day it is sent. The move is in 5 weeks (about 11 January
+  2027), so the 1-month notice ends before it and no extra rent is owed (L-215).
+  If sent by recorded delivery instead and received after about 3 days
+  (10 December), the notice would end on 10 January 2027: still compatible, but
+  with only one day to spare. With the 3-month period, the notice would run
+  until 7 March 2027, about 8 weeks of rent for nothing.
 
 4. FORBIDDEN CLAUSES
-
 | Lease clause (article) | What it says | Housing Code article that forbids it |
 |------------------------|--------------|--------------------------------------|
-| Article 4.1 | Requires the tenant to pay rent exclusively by direct debit. | Article L-220 (a) |
-| Article 4.2 | Imposes a penalty of 10% of the rent for each week of late payment. | Article L-220 (b) |
-| Article 7.3 | Requires the tenant to take out insurance exclusively with the landlord's chosen insurer, VOGON INSURANCE. | Article L-220 (d) |
-| Article 7.5 | Completely forbids keeping pets, without the exception for dangerous species stated in the Housing Code. | Article L-220 (c) |
+| Art. 4.1 - Method of payment | Rent payable exclusively by direct debit | L-220 a) |
+| Art. 4.2 - Late payment | 10% of the rent penalty per week of delay | L-220 b) |
+| Art. 7.3 - Insurance | Home must be insured exclusively with VOGON INSURANCE | L-220 d) |
+| Art. 7.5 - Pets | Any pet whatsoever is forbidden | L-220 c) |
 
-According to Article L-220, these forbidden clauses are deemed unwritten and have no legal effect. The rest of the tenancy agreement remains applicable.
+Notes: under L-220 these clauses are deemed unwritten and the rest of the lease
+still applies. The pet ban would only be valid for species classified as dangerous
+(e.g. the Ravenous Bugblatter Beast of Traal), which the lease does not limit itself to.
+Not forbidden: Art. 6.1 (3-month notice, but the reduced period overrides it
+via L-213), Art. 8 (inventory, shared jointly with no cost to the tenant, so
+L-220 e) is not triggered), and Art. 7 (works: consistent with L-218).
