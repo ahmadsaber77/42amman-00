@@ -1,5 +1,4 @@
 | Action | Owner | Deadline |
-|---|---|---|
 | Prepare and send 3D renders of the three AUBE lamps in matt brass finish to Helena Brandt. | Sofia Reyes | Within 3 days |
 | Produce the three AUBE prototypes with a matt brass finish. | Thomas Petit | In 9 days |
 | Update the AUBE packaging files to include Bazar Betelgeuse's new logo, following the new brand guidelines. | Sofia Reyes | Before the new logo takes effect (in 10 days) |
