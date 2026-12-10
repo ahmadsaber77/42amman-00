@@ -1,10 +1,9 @@
-
 | Action | Owner | Deadline |
 |---|---|---|
-| Prepare and send 3D renders of the 3 AUBE lamps in matt brass finish to Helena Brandt. | Sofia Reyes | Within 5 days |
-| Produce 3 AUBE prototypes with a matt brass finish. | Thomas Petit | In 10 days |
-| Update the AUBE packaging files to include Bazar Betelgeuse's new logo. | Sofia Reyes | Not specified |
-| Confirm when the packaging files are needed and whether Helena Brandt must approve them before printing. | You (Project Manager) | Not specified |
-| Decide with Helena Brandt whether to proceed with 1,500 or 1,800 units, explain that 2,000 units are impossible for the launch and that the additional 300 lamps would be delivered one week after launch, then confirm the exact quantity to Aiko Nguyen. | You (Project Manager) | Within 6 days |
-| Prepare a short and clear AUBE project status update covering current progress, risks, and recommendations for the management committee. | You (Project Manager) | Before the management committee in 3 days at 9am |
-| Arrange a call with Helena Brandt to address her concerns and provide reassurance about the AUBE launch. | You (Project Manager) | In the next few days |
+| Prepare and send 3D renders of the three AUBE lamps in matt brass finish to Helena Brandt. | Sofia Reyes | Within 3 days |
+| Produce the three AUBE prototypes with a matt brass finish. | Thomas Petit | In 9 days |
+| Update the AUBE packaging files to include Bazar Betelgeuse's new logo, following the new brand guidelines. | Sofia Reyes | Before the new logo takes effect (in 10 days) |
+| Confirm with Helena Brandt when the packaging files are required and whether she must approve them before printing. | You (Project Manager) | As soon as possible |
+| Discuss the production quantities with Helena Brandt, explain that 2,000 units are impossible for launch, agree on 1,500 units for launch plus 300 additional lamps one week later, and confirm the exact quantity with Aiko Nguyen. | You (Project Manager) | Within 4 days |
+| Prepare a short AUBE project status update covering current progress, risks, and recommendations for the management committee. | You (Project Manager) | Before the management committee in 2 days at 9am |
+| Arrange a call with Helena Brandt to address her concerns and provide reassurance about the AUBE launch. | You (Project Manager) | Within the next few days |
