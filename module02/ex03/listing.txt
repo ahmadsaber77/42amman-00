@@ -1,0 +1,11 @@
+ITEM 1: Compact Wooden Desk
+- Description: A small wooden desk in good used condition. It has a few minor scratches but is still sturdy and practical. Suitable for studying or working from home.
+- Price: 35 JOD
+
+ITEM 2: Modern Table Lamp
+- Description: A simple table lamp in good working condition. It provides comfortable light for reading or studying. It has some minor signs of use.
+- Price: 12 JOD
+
+ITEM 3: Classic Wooden Chair
+- Description: A used wooden chair in good condition. It is stable and comfortable for everyday use, with a few visible scratches.
+- Price: 15 JOD
